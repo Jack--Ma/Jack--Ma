@@ -1,7 +1,17 @@
-# Jack Ma
+## Jack Ma
 
-Senior iOS engineer and mobile engineering lead based in Japan. I build native iOS apps and focus on architecture, audio and video, and performance. I also lead delivery across iOS and Android.
+Hi, I’m Jack Ma, a **senior iOS engineer** based in **Tokyo, Japan**. I lead a mobile team that ships iOS and Android apps. My day-to-day work spans native iOS architecture, audio and video features, and performance tuning. I’ve also helped build a social app with `React Native` and mobile apps with `Flutter`.
 
-I’m building Daynest, a SwiftUI personal finance app for iPhone and iPad with AI-assisted bookkeeping.
+Earlier in my career in China, I helped build mobile apps used by **tens of millions of people**. That work gave me a strong foundation in mobile development.
 
-[Portfolio](https://jack--ma.github.io/) · [日本語](https://jack--ma.github.io/resume-ja.html) · [English](https://jack--ma.github.io/resume-en.html) · [中文](https://jack--ma.github.io/resume-zh.html)
+These days I’m learning to build `AI agents` and exploring ways to use AI in mobile and web apps.
+
+### Personal projects
+
+* **Daynest·日栖** is a `SwiftUI` app for managing personal finances and keeping everyday notes. It uses `AI` to look up transactions and scan bills, and `iCloud` to sync across devices. I’m getting it ready for launch. [Daynest website](https://daynest.fromjm.com/en/)
+
+* [My AI Skills](https://github.com/jackma86/agent-skills) · [My Blog](https://blog.fromjm.com/)
+
+### Résumé
+
+[中文](https://cv.fromjm.com/resume-zh.html) · [English](https://cv.fromjm.com/resume-en.html) · [日本語](https://cv.fromjm.com/resume-ja.html)

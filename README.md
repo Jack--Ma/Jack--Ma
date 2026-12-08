@@ -1,4 +1,4 @@
-Hi, I’m Jack Ma, a **senior iOS engineer** based in **Tokyo, Japan**. I lead a mobile team that ships iOS and Android apps. My day-to-day work spans native iOS architecture, audio and video features, and performance tuning. I’ve also helped build a social app with `React Native` and mobile apps with `Flutter`.
+Hi, I’m **Jack Ma**, a **senior iOS engineer** based in **Tokyo, Japan**. I lead a mobile team that ships iOS and Android apps. My day-to-day work spans native iOS architecture, audio and video features, and performance tuning. I’ve also helped build a social app with `React Native` and mobile apps with `Flutter`.
 
 Earlier in my career in China, I helped build mobile apps used by **tens of millions of people**. That work gave me a strong foundation in mobile development.
 
@@ -10,7 +10,7 @@ These days I’m learning to build `AI agents` and exploring ways to use AI in m
 
 * **Daynest·日栖** is a `SwiftUI` app for managing personal finances and keeping everyday notes. It uses `AI` to look up transactions and scan bills, and `iCloud` to sync across devices. I’m getting it ready for launch. [Daynest website](https://daynest.fromjm.com/en/)
 
-[My AI Skills](https://github.com/jackma86/agent-skills) · [My Blog](https://blog.fromjm.com/)
+[My AI Skills](https://github.com/jackma86/agent-skills) · [My Blog](https://blog.fromjm.com/en/)
 
 ### Résumé
 

@@ -8,7 +8,7 @@
 
 ### 個人プロジェクト
 
-* **Daynest·日栖** は、家計を管理し、日々の出来事を記録できるアプリです。`SwiftUI`、`iCloud`、`AI` を活用し、取引履歴の AI 検索や明細の読み取り、端末間のデータ同期に対応しています。現在リリース準備中です。[Daynest 公式サイト（英語）](https://daynest.fromjm.com/en/)
+* **Daynest·日栖** は、家計を管理し、日々の出来事を記録できるアプリです。`SwiftUI`、`iCloud`、`AI` を活用し、取引履歴の AI 検索や明細の読み取り、端末間のデータ同期に対応しています。現在リリース準備中です。[Daynest 公式サイト](https://daynest.fromjm.com/ja/)
 
 * [自作の AI スキル](https://github.com/jackma86/agent-skills) · [個人ブログ](https://blog.fromjm.com/)
 

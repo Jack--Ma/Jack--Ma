@@ -8,7 +8,7 @@
 
 ### 个人项目
 
-* 『**Daynest·日栖**』，基于`SwiftUI`+`iCloud`+`AI`开发的个人财务+记录应用，支持 AI 查账、账单识别和跨设备同步。正在积极准备上线中，查看App官网 [Daynest](https://daynest.fromjm.com/zh-hans/)。
+* 『**Daynest·日栖**』，基于`SwiftUI`+`iCloud`+`AI`开发的个人财务+记录应用，支持 AI 查账、账单识别和跨设备同步。现已上架 App Store。[在 App Store 下载](https://apps.apple.com/app/id6841279167) · [Daynest 官网](https://daynest.fromjm.com/zh-hans/)
 
 [My AI Skill](https://github.com/jackma86/agent-skills) · [My Blog](https://blog.fromjm.com/)
 

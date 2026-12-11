@@ -8,7 +8,7 @@ These days I’m learning to build `AI agents` and exploring ways to use AI in m
 
 ### Personal projects
 
-* **Daynest·日栖** is a `SwiftUI` app for managing personal finances and keeping everyday notes. It uses `AI` to look up transactions and scan bills, and `iCloud` to sync across devices. I’m getting it ready for launch. [Daynest website](https://daynest.fromjm.com/en/)
+* **Daynest·日栖** is a `SwiftUI` app for managing personal finances and keeping everyday notes. It uses `AI` to look up transactions and scan bills, and `iCloud` to sync across devices. It’s now available on the App Store. [Download on the App Store](https://apps.apple.com/app/id6841279167) · [Daynest website](https://daynest.fromjm.com/en/)
 
 [My AI Skills](https://github.com/jackma86/agent-skills) · [My Blog](https://blog.fromjm.com/en/)
 
